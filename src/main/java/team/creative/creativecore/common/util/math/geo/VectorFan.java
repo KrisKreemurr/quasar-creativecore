@@ -155,7 +155,7 @@ public class VectorFan {
             
             if (doMinMaxLate() && !box.allowOverlap) {
                 if (holder.facing.axis != Axis.X)
-                    x = Mth.clamp(x, holder.minX, holder.maxX);
+                    x = Math.clamp(x, holder.minX, holder.maxX);
         
         for (int i = 0; i < inside.length; i++) {
             float valueOne = coords[i].get(one);

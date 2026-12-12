@@ -115,11 +115,11 @@ public class VectorFanClient {
             
             if (fan.doMinMaxLate() && !box.allowOverlap) {
                 if (holder.facing.axis != Axis.X)
-                    x = Mth.clamp(x, holder.minX, holder.maxX);
+                    x = Math.clamp(x, holder.minX, holder.maxX);
                 if (holder.facing.axis != Axis.Y)
-                    y = Mth.clamp(y, holder.minY, holder.maxY);
+                    y = Math.clamp(y, holder.minY, holder.maxY);
                 if (holder.facing.axis != Axis.Z)
-                    z = Mth.clamp(z, holder.minZ, holder.maxZ);
+                    z = Math.clamp(z, holder.minZ, holder.maxZ);
             }
             
             float oldX = Float.intBitsToFloat(vertices[index]);

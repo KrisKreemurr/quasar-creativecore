@@ -53,7 +53,7 @@ public enum BoxEdge {
             s = Math.max(0.0, (b - d) / a);
         } else if (s < 0.0) { // Clamp ray parameter s >= 0 (in front of player)
             s = 0.0;
-            t = Mth.clamp(e / c, 0.0, 1.0);
+            t = Math.clamp(e / c, 0.0, 1.0);
         }
         
         Vec3 closestOnRay = start.add(u.scale(s));
